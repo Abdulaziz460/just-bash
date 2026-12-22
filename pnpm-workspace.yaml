@@ -16,3 +16,4 @@ onlyBuiltDependencies:
 # immediately after publication.
 minimumReleaseAgeExclude:
   - run
+trustLockfile: true
